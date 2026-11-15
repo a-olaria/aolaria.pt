@@ -64,14 +64,18 @@
       }
       .rules + h1 { margin-top: clamp(1.1rem, 2.4vw, 1.925rem); }
       h1 + .rules { margin-top: clamp(1.1rem, 2.4vw, 1.925rem); }
-      .wip {
-        margin: clamp(2rem, 5vw, 4rem) 0 0;
-        font-family: "A Olaria Text", "Times Regular", "Times New Roman", Times, serif;
-        font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+      .subscricao-text {
+        max-width: 44rem;
+        margin: clamp(2rem, 5vw, 4rem) auto 0;
+        font-family: "Times Regular", "Times New Roman", Times, serif;
+        font-size: clamp(1.15rem, 1.9vw, 1.5rem);
         font-weight: 400;
-        letter-spacing: 0.06em;
-        line-height: 1.35;
+        line-height: 1.55;
+        text-align: justify;
+        text-justify: inter-word;
       }
+      .subscricao-text p { margin: 0 0 1.3em; }
+      .subscricao-text a { color: inherit; text-underline-offset: 0.2em; }
       .back-link {
         position: fixed;
         bottom: clamp(1.5rem, 4vw, 3.5rem);
@@ -90,7 +94,11 @@
       <div class="rules rules--top" aria-hidden="true"></div>
       <h1>Subscrição por Selos</h1>
       <div class="rules rules--bottom" aria-hidden="true"></div>
-      <p class="wip">WIP</p>
+      <div class="subscricao-text">
+        <p>A Olaria é uma revista de distribuição unicamente em papel. Esta distribuição é feita manualmente por nós e por amigos do projeto, em locais que achamos que fazem sentido e que nos são convenientes logisticamente. Por isso, pode ser difícil garantir que encontras sempre a edição mais recente.</p>
+        <p>Para te ajudar, criámos uma «subscrição postal». Funciona assim: envias-nos a tua morada e um número de selos à tua escolha, para uma morada que te indicamos, e nós enviamos-te as novas edições diretamente para ti, enquanto tivermos selos teus. Avisamos-te quando os teus selos estiverem a acabar, para decidires se queres enviar mais ou não.</p>
+        <p>Para subscreveres ou saberes mais, envia-nos um email para <a href="mailto:aolaria@sapo.pt">aolaria@sapo.pt</a>.</p>
+      </div>
       <a class="back-link" href="/">Voltar</a>
     </main>
   </body>
