@@ -35,7 +35,7 @@
         box-sizing: border-box;
         display: flex;
         flex-direction: column;
-        justify-content: center;
+        justify-content: flex-start;
         min-height: 100vh;
         padding: clamp(1.5rem, 4vw, 3.5rem);
         text-align: center;
@@ -82,18 +82,13 @@
         text-underline-offset: 0.3em;
         text-transform: uppercase;
       }
-      nav a { font-size: 0.95rem; }
-      .nav-secondary {
-        margin-top: clamp(0.9rem, 2vw, 1.5rem);
-        gap: clamp(0.8rem, 2.5vw, 1.6rem);
-      }
       .nav-secondary a {
         font-family: "Times Regular", "Times New Roman", Times, serif;
-        font-size: 0.78rem;
+        font-size: 0.95rem;
         font-weight: 400;
         letter-spacing: 0.14em;
       }
-      #como-contribuir { margin-top: clamp(3rem, 8vw, 6rem); }
+      #como-contribuir { margin-top: clamp(1rem, 2.2vw, 1.75rem); }
       h2, p { margin: 0; }
       h2 {
         font-family: "Times Regular", "Times New Roman", Times, serif;
@@ -103,6 +98,25 @@
         text-transform: uppercase;
       }
       #como-contribuir p { margin-top: 0.55rem; }
+      .divider {
+        width: 100%;
+        margin: clamp(1rem, 2.2vw, 1.75rem) 0 0;
+        border: 0;
+        border-top: 1px solid currentColor;
+      }
+      .manifesto-text {
+        width: 100%;
+        max-width: 70rem;
+        margin: clamp(1rem, 2.2vw, 1.75rem) auto 0;
+        font-family: "Times Regular", "Times New Roman", Times, serif;
+        font-size: clamp(0.95rem, 1.5vw, 1.25rem);
+        font-weight: 400;
+        line-height: 1.55;
+        text-align: justify;
+        text-justify: inter-word;
+      }
+      .manifesto-text p { margin: 0 0 1.2em; }
+      .manifesto-text a { text-underline-offset: 0.2em; }
     </style>
   </head>
   <body>
@@ -122,6 +136,14 @@
         <h2>Para comentários e sugestões</h2>
         <p><a href="mailto:aolaria@sapo.pt">aolaria@sapo.pt</a></p>
       </section>
+      <hr class="divider">
+      <div class="manifesto-text">
+        <p>Só quando damos corpo às ideias é que as conseguimos compreender totalmente. Ao partirmos de uma visão inicial, uma ideia percorre um caminho que nem sempre corresponde ao esperado, mas assim que a conseguimos materializar, algo que inicialmente era difuso torna-se concreto e com um propósito.</p>
+        <p>As ideias constroem-se umas em cima das outras, e são apenas limitadas pelo quão as queremos expandir. A Olaria procura ser um espaço livre, gratuito e de livre formato, onde qualquer pessoa pode expandir horizontes e dar corpo a ideias latentes. Um espaço disposto a ouvir ou a dar voz a qualquer pessoa que queira fazer parte d’A Olaria.</p>
+        <p>A Olaria é gratuita para quem lê e não procuramos de forma alguma lucrar com o projeto. Não queremos que o dinheiro seja a condição de pensar em conjunto. Os custos repartem-se por quem pode e por quem quer, sem publicidade e sem comprar influência. Organizamo-nos internamente de forma horizontal, mas sem fingir que todos fazemos tudo. Erramos, corrigimos e fazemos melhor a seguir. Não temos partido, mas tomamos partidos; não apoiamos candidatos, mas apoiamos causas; não aceitamos dinheiro de estruturas partidárias, mas não descartamos parcerias comunitárias. Não queremos uma linha única; queremos uma linha honesta e diversa.</p>
+        <p>A distribuição em papel oferece-nos um desafio importante. Espalhamos e damos para espalhar exemplares em cafés, escolas, associações, paragens de autocarro, mãos, em cartas, etc. Quem recebe pode guardar, devolver, comentar ou escrever. A revista só existe quando circula.</p>
+        <p>Se tens um texto, um desenho, uma ideia ou uma pergunta, envia-nos. Não precisa de ser um projeto acabado, nem de ser bonito ou eloquente. Apreciamos pensamentos em bruto. Só precisa de ser teu. Escreve-nos para <a href="mailto:aolaria@sapo.pt">aolaria@sapo.pt</a> e participa no projeto.</p>
+      </div>
     </main>
   </body>
 </html>
